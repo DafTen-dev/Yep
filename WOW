@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>This is my first program.</title>
+    </head>
+    <body>
+       
+       <h1> <a href="https://www.google.com" target=_self title="This takes you to Google">
+            Google
+        </a></h1>
+        <h1><a href="second page.html" target=_blank title="This takes you to second page">
+            This is the second page
+        </a></h1>
+        <h1><a href="mailto:daftensamir123@gmail.com">
+            Email me
+         </a>
+        </h1>
+        <h1>The first heading ever.</h1><hr>
+        <a href="https://en.wikipedia.org/wiki/Welcome">
+            <img src="images/welcome.png" width=200 height="200" title="This is an image of welcome">
+        </a>
+        <h2><hr>
+            The first body ever to BE.
+        </h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, omnis aliquid.<br> In quam quos cupiditate aliquam dignissimos laboriosam laudantium.<br> Ab itaque vero maiores, ipsam corporis unde eligendi est quis iusto?
+        </p>
+        <audio controls autoplay muted loop src="songs/cool song.mp3"></audio>
+        <br>
+         <video controls autoplay loop muted src="songs/Aim Lab 2026.02.04 - 17.11.23.01.mp4" width="500" >
+            <source src="songs/Aim Lab 2026.02.04 - 17.11.23.01.mp4">
+            <source src="songs/Aim Lab 2026.02.04 - 17.11.23.01.WebM">
+         </video>
+         <br><hr>
+         <h2>The result!</h2><br><hr>
+         <video controls src="songs/Roblox-2026-01-24T06_42_27.421Z.mp4" width=500>
+            <source src="songs/Roblox-2026-01-24T06_42_27.421Z.mp4">
+            <source src="songs/Roblox-2026-01-24T06_42_27.421Z.WebM">
+         </video>   
+           <p><b>This is the best text in the world.</b></p>
+           <p><i>This is the best text in the world.</i></p>
+            <p>This is the <big>best</big> text in the world.</p>
+             <p><small>This is the best text in the world.</small></p>
+             <p>This is <sub>subscript</sub> text.</p>
+             <p>This is <sup>superscript</sup> text.</p>
+            <p>This is <ins>inserted</ins> text.</p>
+            <p>This is <del>deleted</del> text.</p>
+    </body>
+</html>
